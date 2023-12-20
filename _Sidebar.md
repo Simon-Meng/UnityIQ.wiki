@@ -1,3 +1,3 @@
 ### 碰撞检测
-* [SAT](wiki/SAT) <br>
-* [GJK](wiki/GJK)
+* [SAT](https://github.com/Simon-Meng/UnityIQ/wiki/SAT) <br>
+* [GJK](https://github.com/Simon-Meng/UnityIQ/wiki/GJK)
