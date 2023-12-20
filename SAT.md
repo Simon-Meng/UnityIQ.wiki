@@ -1,5 +1,5 @@
 ## 分离轴定理 SAT(Separating Axis Theorem)
-[Demo](Unity/Assets/碰撞检测/SAT)
+[Demo](https://github.com/Simon-Meng/UnityIQ/tree/main/Unity/Assets/%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B/SAT)
 
 ### 定义：
 用于判断两个 **凸多边形** 是否相交。<br>
