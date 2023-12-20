@@ -1,3 +1,3 @@
 ### 碰撞检测
-[SAT](wiki/SAT) <br>
-[GJK](wiki/GJK)
+[SAT](碰撞检测/SAT) <br>
+[GJK](碰撞检测/GJK)
