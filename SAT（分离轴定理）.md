@@ -1,8 +1,0 @@
-- [主页](wiki/Home)
-- [设计文档](wiki/Design-Doc)
-  - [设计概要](wiki/Design-Summary)
-  - [详细设计](wiki/Detailed-Design)
-- [API 参考](wiki/API-Reference)
-  - [认证 API](wiki/Authentication-API)
-  - [用户 API](wiki/User-API)
-- [常见问题](wiki/FAQ)
